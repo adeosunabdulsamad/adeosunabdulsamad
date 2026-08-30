@@ -19,7 +19,6 @@ I am Adeosun Abdulsamad, currently working as a Software Engineer at the ALX Sof
 ![GitLab](https://img.shields.io/badge/-GitLab-FCA121?style=flat-square&logo=gitlab)
 ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
-![Github Stats](https://github-readme-stats.vercel.app/api?username=adeosunabdulsamad&count_private=true&show_icons=true&include_all_commits=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=adeosunabdulsamad&hide=TeX&layout=compact)
+![Github Stats](https://github-stats-extended.vercel.app/api?username=adeosunabdulsamad&show_icons=true&include_all_commits=true)
 
 ![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=adeosunabdulsamad.adeosunabdulsamad)
