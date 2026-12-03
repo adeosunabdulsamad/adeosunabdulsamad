@@ -6,18 +6,18 @@ I'm an AI automation specialist and an Electrical and Electronics Engineering gr
 [![Medium Badge](https://img.shields.io/badge/Abdulsamadadeosun-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@adeosunabdulsamad25/)
 [![Gmail Badge](https://img.shields.io/badge/-adeosunabdulsamad25@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white)](mailto:adeosunabdulsamad25@gmail.com)
 
-## 🤖 What I work on
+## What I work on
 
 - **LLM applications:** integrating the Claude, OpenAI and Mistral APIs into workflows for content enhancement, AI scoring and reply classification
 - **RAG pipelines and AI agents:** retrieval-based assistants and an AI conversational sales system built on n8n with a platform-agnostic core engine and PostgreSQL
 - **Reliable automation:** a dedicated n8n error workflow on every workflow I build, sending Telegram alerts with the date, error type and the data that caused the failure
 - **Messaging integrations:** WhatsApp Cloud API, Twilio and Plivo, connected to CRMs such as GoHighLevel
 
-## 🛠️ Featured project
+## Featured project
 
 **[safenv](https://github.com/adeosunabdulsamad/safenv)** (in development): a Python command-line tool that checks `.env` files are present and customises `.gitignore` for each project. Documentation is in progress.
 
-## ⚡ Technologies
+## Technologies
 
 ![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=Python)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)
