@@ -35,11 +35,11 @@ I'm an AI automation specialist and an Electrical and Electronics Engineering gr
 ![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
 ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)
 
-## 📚 Currently focusing on
+## Currently focusing on
 
 AWS certifications, starting with AWS Certified AI Practitioner.
 
-## 📬 Open to
+## Open to
 
 AI engineering internships and roles where I can keep building LLM, RAG and automation solutions alongside a team.
 
